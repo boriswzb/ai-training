@@ -1,0 +1,23 @@
+{
+  "name": "ai-training-calculator",
+  "version": "1.0.0",
+  "private": false,
+  "description": "AI 训练算力计算器 — 基于 DeepSeek-V3 / Qwen / 华为昇腾的算力估算工具",
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start -p 3001",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^16.2.7",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.0.0"
+  }
+}
